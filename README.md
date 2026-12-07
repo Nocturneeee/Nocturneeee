@@ -125,7 +125,7 @@
 
 | 🕹️ Stat | ▰▰▰▰▰▰▰▰▱▱ | Level |
 |:--|:--|:--|
-| 🐍 Python | `████████░░` | **80%** |
+| 📒 Javascript | `████████░░` | **80%** |
 | 📊 Data Science | `███████░░░` | **70%** |
 | 🧠 AI / ML | `██████░░░░` | **60%** |
 | ⚛️ React | `██████░░░░` | **60%** |
@@ -140,7 +140,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/♪_Lo--Fi_/_Synthwave_/_Focus_Beats-0D1117?style=for-the-badge&logo=spotify&logoColor=00FF41&labelColor=0D1117&color=00FF41" />
+<img src="https://img.shields.io/badge/♪_Lo--Fi_/_RnB_/_Focus_Beats-0D1117?style=for-the-badge&logo=spotify&logoColor=00FF41&labelColor=0D1117&color=00FF41" />
 
 </div>
 
