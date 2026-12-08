@@ -33,7 +33,7 @@
 
 **🧠 Languages**
 
-<img src="https://skillicons.dev/icons?i=py,c,java,js,html,css,r&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,c,java,js,css,r&theme=dark" />
 
 **🌐 Frameworks & Libraries**
 
