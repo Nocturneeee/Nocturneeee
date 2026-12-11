@@ -169,4 +169,4 @@ $ exit 0   # GAME OVER? Nah — INSERT COIN TO CONTINUE 🪙
 
 <!-- badge-auto: badge-pr-1 pr1 -->
 
-<p align="center"><sub>Nocturneeee · <a href="https://www.gitskins.com/readme-generator?template=community-night-shift-zckz">Night Shift</a> 🍵 <a href="https://github.com/nocturneeee">Mactha</a> · generated with <a href="">GitSkins</a></sub></p>
+<p align="center"><sub>Nocturneeee · <a href="https://www.gitskins.com/readme-generator?template=community-night-shift-zckz">Night Shift</a> 🍵 <a href="https://github.com/nocturneeee">Mactha</a> · generated with <a href="">GS</a></sub></p>
