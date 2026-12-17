@@ -116,7 +116,7 @@
 + [ACTIVE]    🚀 Building: Data Science & ML Projects
 + [ACTIVE]    📚 Learning: AI/ML, Deep Learning, React
 + [ACTIVE]    💻 Grinding: DSA & Competitive Programming
-! [PENDING]   📊 Goal: Publish research in Data Science
+! [ON GOING]   📊 Goal: Publish research in Data Science
 ! [PENDING]   🌐 Shipping: Full-stack data-driven web apps
 - [LOCKED]    👑 Boss Fight: Land a dream role in Data Science / AI
 ```
